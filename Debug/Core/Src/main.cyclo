@@ -1,0 +1,15 @@
+../Core/Src/main.c:113:5:main	1
+../Core/Src/main.c:191:6:SystemClock_Config	4
+../Core/Src/main.c:239:13:MX_ADC1_Init	3
+../Core/Src/main.c:286:13:MX_I2C1_Init	2
+../Core/Src/main.c:320:13:MX_TIM1_Init	9
+../Core/Src/main.c:403:13:MX_TIM2_Init	4
+../Core/Src/main.c:448:13:MX_TIM3_Init	4
+../Core/Src/main.c:493:13:MX_GPIO_Init	1
+../Core/Src/main.c:531:6:HAL_TIM_PeriodElapsedCallback	5
+../Core/Src/main.c:572:6:Hall_Sensor_Init	1
+../Core/Src/main.c:579:9:Read_Hall_State	1
+../Core/Src/main.c:583:9:Read_Throttle_ADC	2
+../Core/Src/main.c:636:6:Motor_Commutate	2
+../Core/Src/main.c:650:6:HAL_GPIO_EXTI_Callback	8
+../Core/Src/main.c:699:6:Error_Handler	1

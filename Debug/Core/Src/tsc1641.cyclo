@@ -1,0 +1,4 @@
+../Core/Src/tsc1641.c:30:6:TSC1641_Init	1
+../Core/Src/tsc1641.c:48:6:TSC1641_Start_IT_Reading	2
+../Core/Src/tsc1641.c:57:6:HAL_I2C_MemRxCpltCallback	10
+../Core/Src/tsc1641.c:120:6:HAL_I2C_ErrorCallback	2
